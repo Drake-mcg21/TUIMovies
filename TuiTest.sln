@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36203.30
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TuiTest", "TuiTest.csproj", "{1E83533D-3113-4B53-B270-6D307EEA5FF8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MoviesApp.Shared", "..\MoviesApp\MoviesApp.Shared\MoviesApp.Shared.csproj", "{8EBB909F-0032-9C20-4305-660FF4807003}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1E83533D-3113-4B53-B270-6D307EEA5FF8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1E83533D-3113-4B53-B270-6D307EEA5FF8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1E83533D-3113-4B53-B270-6D307EEA5FF8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1E83533D-3113-4B53-B270-6D307EEA5FF8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8EBB909F-0032-9C20-4305-660FF4807003}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8EBB909F-0032-9C20-4305-660FF4807003}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8EBB909F-0032-9C20-4305-660FF4807003}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8EBB909F-0032-9C20-4305-660FF4807003}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FE4643EC-F6FE-4DCD-A713-EF44BABAD63A}
+	EndGlobalSection
+EndGlobal
